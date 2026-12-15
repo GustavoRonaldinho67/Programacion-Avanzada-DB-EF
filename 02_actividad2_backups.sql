@@ -1,0 +1,14 @@
+USE master;
+GO
+
+-- BACKUP COMPLETO DE NOVAMARKET
+BACKUP DATABASE NovaMarket
+TO DISK = 'C:\Program Files\Microsoft SQL Server\MSSQL16.SQLEXPRESS01\MSSQL\Backup\NovaMarket_Full_EF.bak'
+WITH FORMAT;
+GO
+
+-- BACKUP DIFERENCIAL DE NOVAMARKET
+BACKUP DATABASE NovaMarket
+TO DISK = 'C:\Program Files\Microsoft SQL Server\MSSQL16.SQLEXPRESS01\MSSQL\Backup\NovaMarket_Diferencial_EF.bak'
+WITH DIFFERENTIAL;
+GO
