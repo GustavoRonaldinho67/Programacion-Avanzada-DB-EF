@@ -1,4 +1,4 @@
-# 🛒 Proyecto NovaMarket — Evaluación Integral / Final (EF)
+# 🛒 Proyecto NovaMarket — Evaluación Integral
 
 ![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoft-sql-server&logoColor=white)
 ![T-SQL](https://img.shields.io/badge/T--SQL-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)
